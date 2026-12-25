@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Todo for iPhone</title>
+  <style>
+    :root { color-scheme: light dark; --page: #f2f2f7; --card: #fff; --text: #111; --soft: #5f5f66; --blue: #4a5cf0; }
+    @media (prefers-color-scheme: dark) { :root { --page: #000; --card: #1c1c1e; --text: #f5f5f7; --soft: #a1a1a8; --blue: #6272ff; } }
+    body { margin: 0; padding: 40px 16px; background: var(--page); color: var(--text); font: 17px/1.5 -apple-system, system-ui, sans-serif; }
+    main { max-width: 440px; margin: auto; padding: 28px 24px; background: var(--card); border-radius: 22px; }
+    header { display: flex; gap: 16px; align-items: center; }
+    img { width: 72px; height: 72px; border-radius: 16px; }
+    h1 { margin: 0; font-size: 26px; line-height: 1.2; }
+    p { margin: 4px 0 0; color: var(--soft); font-size: 15px; }
+    ol { margin: 24px 0; padding-left: 22px; }
+    li + li { margin-top: 10px; }
+    a.button { display: block; padding: 14px; border-radius: 14px; background: var(--blue); color: #fff; text-align: center; font-weight: 600; text-decoration: none; }
+    code { display: block; margin-top: 6px; padding: 10px 12px; border-radius: 10px; background: var(--page); color: var(--text); font-size: 13px; overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; }
+    .manual { margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icon.png" alt="">
+      <div>
+        <h1>Todo</h1>
+        <p>Version 1.11.1 · 25 December 2026</p>
+      </div>
+    </header>
+    <ol>
+      <li>You need an iPhone with iOS 17 or later, and LiveContainer 3.7.2 or newer set up with your own Apple ID.</li>
+      <li>On your iPhone, tap <b>Add to LiveContainer</b> below.</li>
+      <li>In LiveContainer, open <b>Sources</b> and tap <b>Install</b> on Todo.</li>
+    </ol>
+    <a class="button" href="livecontainer://source?url=https%3A%2F%2Fsok-chetra.github.io%2Ftodo%2Fapps.json">Add to LiveContainer</a>
+    <p class="manual">If the button does nothing, add this address in LiveContainer › Sources:</p>
+    <code>https://sok-chetra.github.io/todo/apps.json</code>
+  </main>
+</body>
+</html>

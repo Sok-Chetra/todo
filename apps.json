@@ -1,0 +1,25 @@
+{
+  "name": "Todo",
+  "identifier": "com.chetra.TodoApp.source",
+  "iconURL": "https://sok-chetra.github.io/todo/icon.png",
+  "apps": [
+    {
+      "name": "Todo",
+      "bundleIdentifier": "com.chetra.TodoApp",
+      "developerName": "Todo",
+      "localizedDescription": "Tasks, meetings and money in one app.",
+      "iconURL": "https://sok-chetra.github.io/todo/icon.png",
+      "versions": [
+        {
+          "version": "1.11.1",
+          "buildVersion": "17",
+          "buildNumber": "17",
+          "date": "2026-12-25",
+          "downloadURL": "https://sok-chetra.github.io/todo/Todo-1.11.1-17.ipa",
+          "size": 1379323,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ]
+}
