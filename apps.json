@@ -11,12 +11,12 @@
       "iconURL": "https://sok-chetra.github.io/todo/icon.png",
       "versions": [
         {
-          "version": "1.13",
-          "buildVersion": "19",
-          "buildNumber": "19",
+          "version": "1.13.1",
+          "buildVersion": "20",
+          "buildNumber": "20",
           "date": "2026-12-26",
-          "downloadURL": "https://sok-chetra.github.io/todo/Todo-1.13-19.ipa",
-          "size": 1492498,
+          "downloadURL": "https://sok-chetra.github.io/todo/Todo-1.13.1-20.ipa",
+          "size": 1492504,
           "minOSVersion": "17.0"
         }
       ]
